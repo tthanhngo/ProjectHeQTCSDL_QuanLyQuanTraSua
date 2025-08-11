@@ -1,10 +1,7 @@
-# ProjectHeQTCSDL_QuanLyQuanTraSua
-Đồ án cuối kỳ môn Hệ Quản trị Cơ sở Dữ liệu - Đề tài: Quản lý quán trà sữa
+# Projec_QuanLyQuanTraSua
+Đồ án Phân tích thuyết kế hệ thống - Đề tài: Quản lý quán trà sữa
 Thành viên nhóm: 
-- Bùi Thiên Kim - 21110521
-- Nguyễn Quỳnh My - 21110548
-- Phạm Khương Tâm - 21110638
-- Ngô Thanh Thanh - Ngô Thanh Thanh
+Thân Văn Trọng
 Quắ trình thực hiện đồ án:
 1. Đặc tả đề tài
 2. Phân tích thiết kế hệ thống thông tin, cơ sở dữ liệu
